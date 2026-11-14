@@ -20,7 +20,14 @@
     "routing_first": "优先使用",
     "routing_normal": "普通",
     "routing_last": "最后使用",
-    "option_custom": "自定义 ({{value}})"
+    "option_custom": "自定义 ({{value}})",
+    "routing_toggle_label": "路由",
+    "routing_paused_label": "已暂停",
+    "routing_toggle_tooltip": "关闭后不再向此账号发送请求，但账号保持启用，令牌继续刷新，用量继续更新。重新开启时权重恢复为 1。",
+    "routing_toggle_aria": "向凭证 {{name}} 路由请求",
+    "weight_display": "权重",
+    "weight_tooltip": "默认值为 1，最大值为 1,000,000。加权轮询按此比例分配流量。小于或等于 0 时，在所有路由策略下暂停此凭证：不再接收请求，但用量继续更新。",
+    "weight_hint": "默认值为 1，最大值为 1,000,000。<settingsLink>加权轮询</settingsLink>按此比例分配流量。小于或等于 0 时，在所有路由策略下暂停此凭证：不再接收请求，但用量继续更新。"
   },
   "config_management": {
     "visual": {

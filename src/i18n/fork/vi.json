@@ -20,7 +20,14 @@
     "routing_first": "Dùng trước",
     "routing_normal": "Bình thường",
     "routing_last": "Dùng sau",
-    "option_custom": "Tùy chỉnh ({{value}})"
+    "option_custom": "Tùy chỉnh ({{value}})",
+    "routing_toggle_label": "Định tuyến",
+    "routing_paused_label": "Tạm dừng",
+    "routing_toggle_tooltip": "Tắt để ngừng gửi yêu cầu đến tài khoản này nhưng vẫn giữ tài khoản bật, nên token vẫn được làm mới và mức sử dụng vẫn được cập nhật. Bật lại sẽ đặt trọng số về 1.",
+    "routing_toggle_aria": "Định tuyến yêu cầu đến thông tin xác thực {{name}}",
+    "weight_display": "Trọng số",
+    "weight_tooltip": "Mặc định là 1, tối đa 1.000.000. Round robin có trọng số chia lưu lượng theo giá trị này. Giá trị 0 hoặc nhỏ hơn sẽ tạm dừng thông tin xác thực này với mọi chiến lược định tuyến: không nhận yêu cầu nhưng mức sử dụng vẫn được cập nhật.",
+    "weight_hint": "Mặc định là 1, tối đa 1.000.000. <settingsLink>Round robin có trọng số</settingsLink> chia lưu lượng theo giá trị này. Giá trị 0 hoặc nhỏ hơn sẽ tạm dừng thông tin xác thực này với mọi chiến lược định tuyến: không nhận yêu cầu nhưng mức sử dụng vẫn được cập nhật."
   },
   "config_management": {
     "visual": {

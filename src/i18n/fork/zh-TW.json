@@ -20,7 +20,14 @@
     "routing_first": "優先使用",
     "routing_normal": "一般",
     "routing_last": "最後使用",
-    "option_custom": "自訂 ({{value}})"
+    "option_custom": "自訂 ({{value}})",
+    "routing_toggle_label": "路由",
+    "routing_paused_label": "已暫停",
+    "routing_toggle_tooltip": "關閉後不再向此帳號傳送請求，但帳號保持啟用，權杖持續重新整理，用量持續更新。重新開啟時權重恢復為 1。",
+    "routing_toggle_aria": "向憑證 {{name}} 路由請求",
+    "weight_display": "權重",
+    "weight_tooltip": "預設值為 1，最大值為 1,000,000。加權輪詢依此比例分配流量。小於或等於 0 時，在所有路由策略下暫停此憑證：不再接收請求，但用量持續更新。",
+    "weight_hint": "預設值為 1，最大值為 1,000,000。<settingsLink>加權輪詢</settingsLink>依此比例分配流量。小於或等於 0 時，在所有路由策略下暫停此憑證：不再接收請求，但用量持續更新。"
   },
   "config_management": {
     "visual": {

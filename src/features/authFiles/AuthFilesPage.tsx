@@ -44,6 +44,7 @@ import { useAuthFilesModels } from '@/features/authFiles/hooks/useAuthFilesModel
 import { useAuthFilesOauth } from '@/features/authFiles/hooks/useAuthFilesOauth';
 import { useAuthFilesPrefixProxyEditor } from '@/features/authFiles/hooks/useAuthFilesPrefixProxyEditor';
 import { useAuthFilesStatusBarCache } from '@/features/authFiles/hooks/useAuthFilesStatusBarCache';
+import { useReloadOnRoutingPause } from '@/features/authFiles/hooks/useReloadOnRoutingPause';
 import {
   isAuthFilesStatusFilterMode,
   isAuthFilesSortMode,
@@ -378,6 +379,8 @@ export function AuthFilesPage() {
     loadExcluded();
     loadModelAlias();
   }, [isCurrentLayer, loadFiles, loadExcluded, loadModelAlias]);
+
+  useReloadOnRoutingPause(loadFiles);
 
   useInterval(
     () => {

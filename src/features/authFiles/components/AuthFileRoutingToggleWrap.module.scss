@@ -1,0 +1,22 @@
+// matches the card's .toggleLabel so both toggles read as one row
+.routingLabel {
+  font-size: 11px;
+  color: var(--text-tertiary);
+  white-space: nowrap;
+}
+
+.routingPaused {
+  color: var(--warning-color);
+  font-weight: 600;
+}
+
+.pair {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.pair + .pair {
+  padding-left: 12px;
+  border-left: 1px solid var(--border-color);
+}

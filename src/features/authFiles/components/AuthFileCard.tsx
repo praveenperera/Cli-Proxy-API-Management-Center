@@ -34,6 +34,7 @@ import { resolveAuthFileQuotaType } from '@/features/authFiles/logic';
 import type { AuthFileStatusBarData } from '@/features/authFiles/hooks/useAuthFilesStatusBarCache';
 import { AuthFileQuotaSection } from '@/features/authFiles/components/AuthFileQuotaSection';
 import { AuthFileCooldownSection } from './AuthFileCooldownSection';
+import { AuthFileRoutingToggleWrap } from './AuthFileRoutingToggleWrap';
 import { getSiwcBindingStatus, supportsSiwcBinding } from '@/features/oauth/siwcBinding';
 import { SiwcStatusBadge } from '@/features/oauth/components/SiwcStatusBadge';
 import styles from './AuthFileCard.module.scss';
@@ -333,7 +334,15 @@ export function AuthFileCard(props: AuthFileCardProps) {
           )}
         </div>
         {!isRuntimeOnly && (
-          <div className={styles.toggleWrap}>
+          <AuthFileRoutingToggleWrap
+            file={file}
+            className={styles.toggleWrap}
+            disabled={
+              disableControls ||
+              statusUpdating[getAuthFileRefreshKey(file)] === true ||
+              isManualRefreshing
+            }
+          >
             <span className={styles.toggleLabel}>{t('auth_files.status_toggle_label')}</span>
             <ToggleSwitch
               ariaLabel={t('auth_files.card_toggle', { name: file.name })}
@@ -345,7 +354,7 @@ export function AuthFileCard(props: AuthFileCardProps) {
               }
               onChange={(value) => onToggleStatus(file, value)}
             />
-          </div>
+          </AuthFileRoutingToggleWrap>
         )}
       </footer>
     </article>

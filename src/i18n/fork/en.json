@@ -20,7 +20,14 @@
     "routing_first": "Use first",
     "routing_normal": "Normal",
     "routing_last": "Use last",
-    "option_custom": "Custom ({{value}})"
+    "option_custom": "Custom ({{value}})",
+    "routing_toggle_label": "Routing",
+    "routing_paused_label": "Paused",
+    "routing_toggle_tooltip": "Turn off to stop sending requests to this account while keeping it enabled, so its tokens keep refreshing and its usage keeps updating. Turning it back on resets the weight to 1.",
+    "routing_toggle_aria": "Route requests to credential {{name}}",
+    "weight_display": "Weight",
+    "weight_tooltip": "Defaults to 1, maximum 1,000,000. Weighted round robin splits traffic by it. 0 or less pauses this credential under every routing strategy: it gets no requests, but its usage keeps updating.",
+    "weight_hint": "Defaults to 1, maximum 1,000,000. <settingsLink>Weighted round robin</settingsLink> splits traffic by it. 0 or less pauses this credential under every routing strategy: it gets no requests, but its usage keeps updating."
   },
   "config_management": {
     "visual": {

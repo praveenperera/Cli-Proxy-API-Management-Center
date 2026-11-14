@@ -20,7 +20,14 @@
     "routing_first": "먼저 사용",
     "routing_normal": "보통",
     "routing_last": "나중에 사용",
-    "option_custom": "사용자 지정 ({{value}})"
+    "option_custom": "사용자 지정 ({{value}})",
+    "routing_toggle_label": "라우팅",
+    "routing_paused_label": "일시 중지됨",
+    "routing_toggle_tooltip": "끄면 이 계정으로 요청을 보내지 않지만 계정은 활성 상태로 유지되어 토큰이 계속 갱신되고 사용량도 계속 업데이트됩니다. 다시 켜면 가중치가 1로 재설정됩니다.",
+    "routing_toggle_aria": "자격 증명 {{name}}(으)로 요청 라우팅",
+    "weight_display": "가중치",
+    "weight_tooltip": "기본값은 1, 최대값은 1,000,000입니다. 가중 라운드 로빈은 이 값에 따라 트래픽을 나눕니다. 0 이하이면 모든 라우팅 전략에서 이 자격 증명이 일시 중지됩니다. 요청은 받지 않지만 사용량은 계속 업데이트됩니다.",
+    "weight_hint": "기본값은 1, 최대값은 1,000,000입니다. <settingsLink>가중 라운드 로빈</settingsLink>은 이 값에 따라 트래픽을 나눕니다. 0 이하이면 모든 라우팅 전략에서 이 자격 증명이 일시 중지됩니다. 요청은 받지 않지만 사용량은 계속 업데이트됩니다."
   },
   "config_management": {
     "visual": {

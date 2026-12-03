@@ -27,7 +27,16 @@
     "routing_toggle_aria": "Route requests to credential {{name}}",
     "weight_display": "Weight",
     "weight_tooltip": "Defaults to 1, maximum 1,000,000. Weighted round robin splits traffic by it. 0 or less pauses this credential under every routing strategy: it gets no requests, but its usage keeps updating.",
-    "weight_hint": "Defaults to 1, maximum 1,000,000. <settingsLink>Weighted round robin</settingsLink> splits traffic by it. 0 or less pauses this credential under every routing strategy: it gets no requests, but its usage keeps updating."
+    "weight_hint": "Defaults to 1, maximum 1,000,000. <settingsLink>Weighted round robin</settingsLink> splits traffic by it. 0 or less pauses this credential under every routing strategy: it gets no requests, but its usage keeps updating.",
+    "clear_cooldowns_button": "Clear all cooldowns",
+    "clear_cooldowns_hint": "Clear every credential’s rate-limit cooldown and read its usage again",
+    "clear_cooldowns_title": "Clear all cooldowns?",
+    "clear_cooldowns_confirm": "Clear the local rate-limit cooldowns and cached quota readings for every credential, then read their usage again? Use this after an account’s limits were reset upstream. A credential that is still limited cools down again on its next failed request.",
+    "clear_cooldowns_success_one": "Cleared cooldowns on {{count}} credential.",
+    "clear_cooldowns_success_other": "Cleared cooldowns on {{count}} credentials.",
+    "clear_cooldowns_read_failed_one": "The usage read failed for {{count}} credential; the next poll reads it again.",
+    "clear_cooldowns_read_failed_other": "The usage read failed for {{count}} credentials; the next poll reads them again.",
+    "clear_cooldowns_failed": "Could not clear cooldowns: {{message}}"
   },
   "config_management": {
     "visual": {

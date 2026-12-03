@@ -27,7 +27,14 @@
     "routing_toggle_aria": "자격 증명 {{name}}(으)로 요청 라우팅",
     "weight_display": "가중치",
     "weight_tooltip": "기본값은 1, 최대값은 1,000,000입니다. 가중 라운드 로빈은 이 값에 따라 트래픽을 나눕니다. 0 이하이면 모든 라우팅 전략에서 이 자격 증명이 일시 중지됩니다. 요청은 받지 않지만 사용량은 계속 업데이트됩니다.",
-    "weight_hint": "기본값은 1, 최대값은 1,000,000입니다. <settingsLink>가중 라운드 로빈</settingsLink>은 이 값에 따라 트래픽을 나눕니다. 0 이하이면 모든 라우팅 전략에서 이 자격 증명이 일시 중지됩니다. 요청은 받지 않지만 사용량은 계속 업데이트됩니다."
+    "weight_hint": "기본값은 1, 최대값은 1,000,000입니다. <settingsLink>가중 라운드 로빈</settingsLink>은 이 값에 따라 트래픽을 나눕니다. 0 이하이면 모든 라우팅 전략에서 이 자격 증명이 일시 중지됩니다. 요청은 받지 않지만 사용량은 계속 업데이트됩니다.",
+    "clear_cooldowns_button": "모든 쿨다운 해제",
+    "clear_cooldowns_hint": "모든 자격 증명의 속도 제한 쿨다운을 해제하고 사용량을 다시 읽습니다",
+    "clear_cooldowns_title": "모든 쿨다운을 해제할까요?",
+    "clear_cooldowns_confirm": "모든 자격 증명의 로컬 속도 제한 쿨다운과 캐시된 할당량 값을 지우고 사용량을 다시 읽을까요? 계정 한도가 업스트림에서 재설정된 뒤에 사용하세요. 여전히 제한된 자격 증명은 다음 요청이 실패하면 다시 쿨다운됩니다.",
+    "clear_cooldowns_success_other": "{{count}}개 자격 증명의 쿨다운을 해제했습니다.",
+    "clear_cooldowns_read_failed_other": "{{count}}개 자격 증명의 사용량을 읽지 못했습니다. 다음 폴링에서 다시 읽습니다.",
+    "clear_cooldowns_failed": "쿨다운을 해제할 수 없습니다: {{message}}"
   },
   "config_management": {
     "visual": {

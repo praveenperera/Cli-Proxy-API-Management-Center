@@ -27,7 +27,14 @@
     "routing_toggle_aria": "向憑證 {{name}} 路由請求",
     "weight_display": "權重",
     "weight_tooltip": "預設值為 1，最大值為 1,000,000。加權輪詢依此比例分配流量。小於或等於 0 時，在所有路由策略下暫停此憑證：不再接收請求，但用量持續更新。",
-    "weight_hint": "預設值為 1，最大值為 1,000,000。<settingsLink>加權輪詢</settingsLink>依此比例分配流量。小於或等於 0 時，在所有路由策略下暫停此憑證：不再接收請求，但用量持續更新。"
+    "weight_hint": "預設值為 1，最大值為 1,000,000。<settingsLink>加權輪詢</settingsLink>依此比例分配流量。小於或等於 0 時，在所有路由策略下暫停此憑證：不再接收請求，但用量持續更新。",
+    "clear_cooldowns_button": "清除全部冷卻",
+    "clear_cooldowns_hint": "清除每個憑證的限流冷卻並重新讀取用量",
+    "clear_cooldowns_title": "清除全部冷卻？",
+    "clear_cooldowns_confirm": "清除所有憑證的本機限流冷卻和快取的配額讀數，並重新讀取用量？請在上游帳號額度被重設後使用。仍受限的憑證會在下一次請求失敗時重新進入冷卻。",
+    "clear_cooldowns_success_other": "已清除 {{count}} 個憑證的冷卻。",
+    "clear_cooldowns_read_failed_other": "{{count}} 個憑證的用量讀取失敗，下次輪詢時會重新讀取。",
+    "clear_cooldowns_failed": "無法清除冷卻：{{message}}"
   },
   "config_management": {
     "visual": {

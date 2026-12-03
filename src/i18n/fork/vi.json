@@ -27,7 +27,14 @@
     "routing_toggle_aria": "Định tuyến yêu cầu đến thông tin xác thực {{name}}",
     "weight_display": "Trọng số",
     "weight_tooltip": "Mặc định là 1, tối đa 1.000.000. Round robin có trọng số chia lưu lượng theo giá trị này. Giá trị 0 hoặc nhỏ hơn sẽ tạm dừng thông tin xác thực này với mọi chiến lược định tuyến: không nhận yêu cầu nhưng mức sử dụng vẫn được cập nhật.",
-    "weight_hint": "Mặc định là 1, tối đa 1.000.000. <settingsLink>Round robin có trọng số</settingsLink> chia lưu lượng theo giá trị này. Giá trị 0 hoặc nhỏ hơn sẽ tạm dừng thông tin xác thực này với mọi chiến lược định tuyến: không nhận yêu cầu nhưng mức sử dụng vẫn được cập nhật."
+    "weight_hint": "Mặc định là 1, tối đa 1.000.000. <settingsLink>Round robin có trọng số</settingsLink> chia lưu lượng theo giá trị này. Giá trị 0 hoặc nhỏ hơn sẽ tạm dừng thông tin xác thực này với mọi chiến lược định tuyến: không nhận yêu cầu nhưng mức sử dụng vẫn được cập nhật.",
+    "clear_cooldowns_button": "Xóa mọi thời gian chờ",
+    "clear_cooldowns_hint": "Xóa thời gian chờ giới hạn của mọi thông tin xác thực và đọc lại mức sử dụng",
+    "clear_cooldowns_title": "Xóa mọi thời gian chờ?",
+    "clear_cooldowns_confirm": "Xóa thời gian chờ giới hạn cục bộ và số liệu hạn mức đã lưu của mọi thông tin xác thực, rồi đọc lại mức sử dụng? Dùng sau khi giới hạn của tài khoản được đặt lại ở phía nhà cung cấp. Thông tin xác thực vẫn bị giới hạn sẽ chờ lại sau yêu cầu thất bại tiếp theo.",
+    "clear_cooldowns_success_other": "Đã xóa thời gian chờ của {{count}} thông tin xác thực.",
+    "clear_cooldowns_read_failed_other": "Không đọc được mức sử dụng của {{count}} thông tin xác thực; lần thăm dò tiếp theo sẽ đọc lại.",
+    "clear_cooldowns_failed": "Không thể xóa thời gian chờ: {{message}}"
   },
   "config_management": {
     "visual": {

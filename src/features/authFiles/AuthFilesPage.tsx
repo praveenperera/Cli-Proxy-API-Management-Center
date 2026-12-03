@@ -31,6 +31,7 @@ import { BatchActionBar } from '@/features/authFiles/components/BatchActionBar';
 import { OAuthExcludedCard } from '@/features/authFiles/components/OAuthExcludedCard';
 import { OAuthModelAliasCard } from '@/features/authFiles/components/OAuthModelAliasCard';
 import { ProviderTabs } from '@/features/authFiles/components/ProviderTabs';
+import { ClearCooldownsButton } from '@/features/authFiles/components/ClearCooldownsButton';
 import { VaultHeader } from '@/features/authFiles/components/VaultHeader';
 import { VaultPulse } from '@/features/authFiles/components/VaultPulse';
 import { invalidateAuthFileDerivedCaches } from '@/features/authFiles/cacheInvalidation';
@@ -602,6 +603,12 @@ export function AuthFilesPage() {
         refreshingCredentials={refreshingAllCredentials}
         credentialRefreshDisabled={Object.keys(manualRefreshing).length > 0}
         onRefreshCredentials={handleRefreshAllCredentials}
+        extraActions={
+          <ClearCooldownsButton
+            disabled={disableControls || loading}
+            onCleared={() => loadFiles({ background: true })}
+          />
+        }
       />
       <AuthFileRefreshResults results={refreshResults} onClose={closeRefreshResults} />
       <input

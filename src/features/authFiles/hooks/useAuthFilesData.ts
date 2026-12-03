@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useRef, useState, type ChangeEvent, type RefObject } from 'react';
 import { useTranslation } from 'react-i18next';
 import { apiClient, authFilesApi } from '@/services/api';
+import { clearCredentialCooldowns } from '@/features/authFiles/cooldownClear';
 import type { AuthFileRefreshResult } from '@/services/api/authFiles';
 import { getAuthFileRefreshKey } from '@/features/authFiles/manualRefresh';
 import { notifyAuthFilesChanged } from '@/features/authFiles/authFilesEvents';
@@ -631,7 +632,7 @@ export function useAuthFilesData(options?: UseAuthFilesDataOptions): UseAuthFile
           setCooldownResetting((prev) => ({ ...prev, [authIndex]: true }));
 
           try {
-            await authFilesApi.resetCooldown(authIndex);
+            await clearCredentialCooldowns(authIndex, item.name);
             if (connectionRevision !== apiClient.getConnectionRevision()) return;
             invalidateInFlightLoads();
             setFiles((prev) =>
